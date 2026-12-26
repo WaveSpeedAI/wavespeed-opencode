@@ -11,7 +11,7 @@
 
 Generate and edit images, videos, audio and 3D from [OpenCode](https://opencode.ai) with every model on [WaveSpeed](https://wavespeed.ai). The plugin adds two things:
 
-- **The hosted WaveSpeed MCP server** (`https://api.wavespeed.ai/mcp`): tools to generate, edit and extend images and videos (default models Seedream 5 Pro and Seedance 2.5), run any model, read its input schema, check prices and your balance. Nothing to install; you approve the connection once in your browser.
+- **The hosted WaveSpeed MCP server** (`https://api.wavespeed.ai/mcp`): tools to generate, edit and extend images and videos (default models Seedream 5.5 and HappyWan), run any model, read its input schema, check prices and your balance. Nothing to install; you approve the connection once in your browser.
 - **The `wavespeed` skill**, which tells the agent when to use the MCP tools and when to use the open-source [`wavespeed` CLI](https://github.com/WaveSpeedAI/wavespeed-cli) (for local files, batches and scripts).
 
 ## Install
